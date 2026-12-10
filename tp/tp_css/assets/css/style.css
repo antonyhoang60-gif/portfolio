@@ -1,0 +1,18 @@
+.orange {
+   background-color: orange;  
+}
+div {
+    background-color: blue;
+}
+
+div p{
+    background-color: yellow;
+
+}
+#paragraphe2{
+    margin: 40px;
+}
+#paragraphe3{
+    padding: 40px;
+}
+

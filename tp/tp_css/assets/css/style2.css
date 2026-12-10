@@ -1,0 +1,23 @@
+.rouge {
+    color:red;
+}
+
+.vert{
+    color : green;
+}
+
+table {
+  border-collapse: collapse;
+  width: 450px;
+}
+
+th, td {
+  border: 1px solid #b5b5b5;
+  padding: 8px 12px;
+
+}
+
+caption {
+    font-weight: bold;
+    text-align: center;
+}
