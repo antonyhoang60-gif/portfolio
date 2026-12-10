@@ -99,3 +99,15 @@ p {
 .carte a {
     color : grey
 }
+
+table {
+    margin-left: auto;
+    margin-right: auto;
+    border-collapse: collapse
+}
+
+th, td {
+  border: 1px solid white;
+  padding: 6px;
+}
+
