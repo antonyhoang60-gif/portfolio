@@ -37,6 +37,7 @@ Un formulaire de contact avec :
 - les champs Nom, Adresse e-mail, Objet (liste déroulante) et Message ;
 - une case à cocher pour accepter l'utilisation des données ;
 - des champs obligatoires (`required`) et une longueur minimale ou maximale pour le nom et le message ;
+- une mention « * = obligatoire » pour repérer les champs à remplir ;
 - un bouton « Envoyer ».
 
 ## Mentions légales
@@ -55,3 +56,4 @@ Tout le style est dans `css/style.css` :
 - Galerie de réalisations en Flexbox : les cartes passent à la ligne selon la largeur de l'écran
 - Cartes blanches de 250 px avec coins arrondis, ombre légère et image recadrée (`object-fit: cover`)
 - Tableau du CV centré, avec des bordures blanches
+- Formulaire de contact en colonne (Flexbox), centré, aligné à gauche et limité à 500 px de large

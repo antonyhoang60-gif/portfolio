@@ -111,3 +111,12 @@ th, td {
   padding: 6px;
 }
 
+form fieldset {
+  display: flex;
+  flex-direction: column;   
+  max-width: 500px;
+  margin: 0 auto;         
+  text-align: left;
+}
+
+
