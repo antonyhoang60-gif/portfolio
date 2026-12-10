@@ -4,7 +4,7 @@
 body{
 
     font-family: "Plus Jakarta Sans", sans-serif;
-    background-image : url(/img/workspace_portrait.png);
+    background-image : url(../img/workspace_portrait.png);
     background-repeat: no-repeat;
     background-size: cover;
     text-align: center;
@@ -46,7 +46,7 @@ p {
 
 @media screen and (orientation:landscape ) {
     body {
-        background-image : url(/img/workspace.jpg);
+        background-image : url(../img/workspace.jpg);
     }
 
 }
