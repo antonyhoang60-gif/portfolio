@@ -24,6 +24,25 @@ La page contient aussi une vidéo (`vid/python_tutorial.mp4`), le menu de naviga
 
 Les TP se trouvent dans le dossier `tp/`.
 
+## Page CV
+
+- Ma formation : BTS CIEL option A à la Providence d'Amiens
+- Mes expériences professionnelles : préparateur de commandes puis coordinateur au Drive d'Auchan, puis Technicien Helpdesk N1 chez Tenexa
+- Un tableau de mes compétences avec leur niveau : langages, maintenance matérielle, logiciels et systèmes d'exploitation
+
+## Page Contact
+
+Un formulaire de contact avec :
+
+- les champs Nom, Adresse e-mail, Objet (liste déroulante) et Message ;
+- une case à cocher pour accepter l'utilisation des données ;
+- des champs obligatoires (`required`) et une longueur minimale ou maximale pour le nom et le message ;
+- un bouton « Envoyer ».
+
+## Mentions légales
+
+La page `mtl.html` contient les mentions légales du site : éditeur, hébergement (GitHub Pages), propriété intellectuelle et données personnelles. Toutes les pages y renvoient grâce à un lien dans le pied de page.
+
 ## Design
 
 Tout le style est dans `css/style.css` :
@@ -35,3 +54,4 @@ Tout le style est dans `css/style.css` :
 - Liens du menu en forme de boutons arrondis avec un effet de flou (`backdrop-filter`)
 - Galerie de réalisations en Flexbox : les cartes passent à la ligne selon la largeur de l'écran
 - Cartes blanches de 250 px avec coins arrondis, ombre légère et image recadrée (`object-fit: cover`)
+- Tableau du CV centré, avec des bordures blanches
